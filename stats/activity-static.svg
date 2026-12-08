@@ -37,25 +37,25 @@ text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif} .small{font-
 <line class="grid" x1="56" x2="584" y1="64.0" y2="64.0" stroke-width="1"/>
 <text class="small t2" x="48" y="68.0" text-anchor="end">3,000</text>
 <text class="small t2" x="62.0" y="60">2023/24 · 8</text>
-<line class="grid" x1="178.9" x2="178.9" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
-<text class="small t2" x="184.9" y="60">2024/25 · 293</text>
-<line class="grid" x1="357.7" x2="357.7" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
-<text class="small t2" x="363.7" y="60">2025/26 · 186</text>
-<line class="grid" x1="536.5" x2="536.5" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
-<text class="small t2" x="542.5" y="60">2026/27 · 2,327</text>
+<line class="grid" x1="178.8" x2="178.8" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
+<text class="small t2" x="184.8" y="60">2024/25 · 293</text>
+<line class="grid" x1="357.4" x2="357.4" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
+<text class="small t2" x="363.4" y="60">2025/26 · 186</text>
+<line class="grid" x1="536.0" x2="536.0" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
+<text class="small t2" x="542.0" y="60">2026/27 · 2,398</text>
 <defs><clipPath id="win"><rect x="0" y="-9" width="220" height="18"/></clipPath></defs>
 
 <g class="fade">
-<polygon class="area a1" points="56.0,194.0 56.0,194.0 59.9,194.0 60.4,193.8 60.9,193.7 117.2,193.7 117.7,193.7 178.4,193.7 178.4,194.0"/>
-<polyline class="line total a2" points="56.0,194.0 59.9,194.0 60.4,193.8 60.9,193.7 117.2,193.7 117.7,193.7 178.4,193.7" stroke-dasharray="123.4"/>
-<polygon class="area a3" points="178.9,194.0 178.9,194.0 210.3,194.0 210.8,194.0 227.9,194.0 228.4,193.9 230.9,193.9 231.3,193.6 233.8,193.6 234.3,193.3 236.2,193.3 236.7,193.2 237.2,192.8 240.7,192.8 241.1,192.7 244.1,192.7 244.6,192.5 245.1,192.3 245.6,192.1 246.0,191.9 246.5,191.8 247.0,191.8 247.5,191.6 248.0,191.3 248.5,191.1 249.0,190.8 249.5,190.8 250.0,190.7 250.4,190.4 271.0,190.4 271.5,189.8 272.0,189.0 274.4,189.0 274.9,189.0 279.8,189.0 280.3,188.8 283.3,188.8 283.8,188.7 284.2,188.7 284.7,188.7 285.2,188.7 285.7,186.6 286.2,183.7 286.7,183.3 288.2,183.3 288.7,181.7 289.1,181.6 289.6,181.6 290.1,181.6 290.6,181.4 294.0,181.4 294.5,181.3 357.2,181.3 357.2,194.0"/>
-<polyline class="line total a4" points="178.9,194.0 210.3,194.0 210.8,194.0 227.9,194.0 228.4,193.9 230.9,193.9 231.3,193.6 233.8,193.6 234.3,193.3 236.2,193.3 236.7,193.2 237.2,192.8 240.7,192.8 241.1,192.7 244.1,192.7 244.6,192.5 245.1,192.3 245.6,192.1 246.0,191.9 246.5,191.8 247.0,191.8 247.5,191.6 248.0,191.3 248.5,191.1 249.0,190.8 249.5,190.8 250.0,190.7 250.4,190.4 271.0,190.4 271.5,189.8 272.0,189.0 274.4,189.0 274.9,189.0 279.8,189.0 280.3,188.8 283.3,188.8 283.8,188.7 284.2,188.7 284.7,188.7 285.2,188.7 285.7,186.6 286.2,183.7 286.7,183.3 288.2,183.3 288.7,181.7 289.1,181.6 289.6,181.6 290.1,181.6 290.6,181.4 294.0,181.4 294.5,181.3 357.2,181.3" stroke-dasharray="186.4"/>
-<polygon class="area a5" points="357.7,194.0 357.7,194.0 399.3,194.0 399.8,193.3 400.3,193.3 400.8,193.2 436.1,193.2 436.6,193.1 439.5,193.1 440.0,193.0 440.5,191.6 441.0,188.5 441.5,186.3 442.0,186.1 443.4,186.1 443.9,186.0 444.4,185.9 536.0,185.9 536.0,194.0"/>
-<polyline class="line total a6" points="357.7,194.0 399.3,194.0 399.8,193.3 400.3,193.3 400.8,193.2 436.1,193.2 436.6,193.1 439.5,193.1 440.0,193.0 440.5,191.6 441.0,188.5 441.5,186.3 442.0,186.1 443.4,186.1 443.9,186.0 444.4,185.9 536.0,185.9" stroke-dasharray="185.1"/>
-<polygon class="area a7" points="536.5,194.0 536.5,194.0 552.7,194.0 553.1,194.0 553.6,193.9 556.6,193.9 557.1,192.8 557.6,191.6 558.0,191.0 558.5,189.2 559.0,188.3 559.5,187.3 560.0,183.6 560.5,182.7 561.0,182.4 561.5,182.2 562.0,181.4 562.4,180.5 562.9,179.0 563.4,175.8 563.9,175.1 564.4,172.8 564.9,172.2 565.4,171.9 565.9,171.7 566.4,171.1 566.9,169.7 567.3,168.7 567.8,167.6 568.3,167.3 568.8,167.0 569.3,167.0 569.8,166.9 570.3,165.6 570.8,164.3 571.3,163.0 571.8,161.8 572.2,159.1 572.7,157.9 573.2,156.9 573.7,149.1 574.2,142.9 574.7,138.3 575.2,132.9 575.7,130.8 576.2,128.1 576.7,126.7 577.1,126.3 577.6,126.3 578.1,126.3 578.6,124.8 579.1,122.4 579.6,120.4 580.1,116.7 580.6,113.5 581.1,109.7 581.6,105.3 582.0,99.5 582.5,97.9 583.0,94.9 583.5,94.4 584.0,93.2 584.0,194.0"/>
-<polyline class="line total a8" points="536.5,194.0 552.7,194.0 553.1,194.0 553.6,193.9 556.6,193.9 557.1,192.8 557.6,191.6 558.0,191.0 558.5,189.2 559.0,188.3 559.5,187.3 560.0,183.6 560.5,182.7 561.0,182.4 561.5,182.2 562.0,181.4 562.4,180.5 562.9,179.0 563.4,175.8 563.9,175.1 564.4,172.8 564.9,172.2 565.4,171.9 565.9,171.7 566.4,171.1 566.9,169.7 567.3,168.7 567.8,167.6 568.3,167.3 568.8,167.0 569.3,167.0 569.8,166.9 570.3,165.6 570.8,164.3 571.3,163.0 571.8,161.8 572.2,159.1 572.7,157.9 573.2,156.9 573.7,149.1 574.2,142.9 574.7,138.3 575.2,132.9 575.7,130.8 576.2,128.1 576.7,126.7 577.1,126.3 577.6,126.3 578.1,126.3 578.6,124.8 579.1,122.4 579.6,120.4 580.1,116.7 580.6,113.5 581.1,109.7 581.6,105.3 582.0,99.5 582.5,97.9 583.0,94.9 583.5,94.4 584.0,93.2" stroke-dasharray="129.4"/>
-<g class="a9" transform="translate(584.0 93.2)"><circle class="totalf ring" r="4" stroke-width="2"/>
-<g clip-path="url(#win)"><g class="a10" transform="translate(0 -2034)">
+<polygon class="area a1" points="56.0,194.0 56.0,194.0 59.9,194.0 60.4,193.8 60.9,193.7 117.2,193.7 117.7,193.7 178.3,193.7 178.3,194.0"/>
+<polyline class="line total a2" points="56.0,194.0 59.9,194.0 60.4,193.8 60.9,193.7 117.2,193.7 117.7,193.7 178.3,193.7" stroke-dasharray="123.3"/>
+<polygon class="area a3" points="178.8,194.0 178.8,194.0 210.1,194.0 210.6,194.0 227.8,194.0 228.2,193.9 230.7,193.9 231.2,193.6 233.6,193.6 234.1,193.3 236.1,193.3 236.6,193.2 237.1,192.8 240.5,192.8 241.0,192.7 243.9,192.7 244.4,192.5 244.9,192.3 245.4,192.1 245.9,191.9 246.4,191.8 246.8,191.8 247.3,191.6 247.8,191.3 248.3,191.1 248.8,190.8 249.3,190.8 249.8,190.7 250.3,190.4 270.8,190.4 271.3,189.8 271.8,189.0 274.2,189.0 274.7,189.0 279.6,189.0 280.1,188.8 283.1,188.8 283.5,188.7 284.0,188.7 284.5,188.7 285.0,188.7 285.5,186.6 286.0,183.7 286.5,183.3 287.9,183.3 288.4,181.7 288.9,181.6 289.4,181.6 289.9,181.6 290.4,181.4 293.8,181.4 294.3,181.3 356.9,181.3 356.9,194.0"/>
+<polyline class="line total a4" points="178.8,194.0 210.1,194.0 210.6,194.0 227.8,194.0 228.2,193.9 230.7,193.9 231.2,193.6 233.6,193.6 234.1,193.3 236.1,193.3 236.6,193.2 237.1,192.8 240.5,192.8 241.0,192.7 243.9,192.7 244.4,192.5 244.9,192.3 245.4,192.1 245.9,191.9 246.4,191.8 246.8,191.8 247.3,191.6 247.8,191.3 248.3,191.1 248.8,190.8 249.3,190.8 249.8,190.7 250.3,190.4 270.8,190.4 271.3,189.8 271.8,189.0 274.2,189.0 274.7,189.0 279.6,189.0 280.1,188.8 283.1,188.8 283.5,188.7 284.0,188.7 284.5,188.7 285.0,188.7 285.5,186.6 286.0,183.7 286.5,183.3 287.9,183.3 288.4,181.7 288.9,181.6 289.4,181.6 289.9,181.6 290.4,181.4 293.8,181.4 294.3,181.3 356.9,181.3" stroke-dasharray="186.2"/>
+<polygon class="area a5" points="357.4,194.0 357.4,194.0 399.0,194.0 399.5,193.3 400.0,193.3 400.5,193.2 435.7,193.2 436.2,193.1 439.2,193.1 439.6,193.0 440.1,191.6 440.6,188.5 441.1,186.3 441.6,186.1 443.1,186.1 443.6,186.0 444.0,185.9 535.6,185.9 535.6,194.0"/>
+<polyline class="line total a6" points="357.4,194.0 399.0,194.0 399.5,193.3 400.0,193.3 400.5,193.2 435.7,193.2 436.2,193.1 439.2,193.1 439.6,193.0 440.1,191.6 440.6,188.5 441.1,186.3 441.6,186.1 443.1,186.1 443.6,186.0 444.0,185.9 535.6,185.9" stroke-dasharray="185.0"/>
+<polygon class="area a7" points="536.0,194.0 536.0,194.0 552.2,194.0 552.7,194.0 553.2,193.9 556.1,193.9 556.6,192.8 557.1,191.6 557.6,191.0 558.1,189.2 558.6,188.3 559.0,187.3 559.5,183.6 560.0,182.7 560.5,182.4 561.0,182.2 561.5,181.4 562.0,180.5 562.5,179.0 563.0,175.8 563.4,175.1 563.9,172.8 564.4,172.2 564.9,171.9 565.4,171.7 565.9,171.1 566.4,169.7 566.9,168.7 567.4,167.6 567.9,167.3 568.3,167.0 568.8,167.0 569.3,166.9 569.8,165.6 570.3,164.3 570.8,163.0 571.3,161.8 571.8,159.1 572.3,157.9 572.7,156.9 573.2,149.1 573.7,142.9 574.2,138.3 574.7,132.9 575.2,130.8 575.7,128.1 576.2,126.7 576.7,126.3 577.1,126.3 577.6,126.3 578.1,124.8 578.6,122.4 579.1,120.4 579.6,116.7 580.1,113.5 580.6,109.7 581.1,105.3 581.6,99.5 582.0,97.9 582.5,94.9 583.0,94.4 583.5,91.6 584.0,90.1 584.0,194.0"/>
+<polyline class="line total a8" points="536.0,194.0 552.2,194.0 552.7,194.0 553.2,193.9 556.1,193.9 556.6,192.8 557.1,191.6 557.6,191.0 558.1,189.2 558.6,188.3 559.0,187.3 559.5,183.6 560.0,182.7 560.5,182.4 561.0,182.2 561.5,181.4 562.0,180.5 562.5,179.0 563.0,175.8 563.4,175.1 563.9,172.8 564.4,172.2 564.9,171.9 565.4,171.7 565.9,171.1 566.4,169.7 566.9,168.7 567.4,167.6 567.9,167.3 568.3,167.0 568.8,167.0 569.3,166.9 569.8,165.6 570.3,164.3 570.8,163.0 571.3,161.8 571.8,159.1 572.3,157.9 572.7,156.9 573.2,149.1 573.7,142.9 574.2,138.3 574.7,132.9 575.2,130.8 575.7,128.1 576.2,126.7 576.7,126.3 577.1,126.3 577.6,126.3 578.1,124.8 578.6,122.4 579.1,120.4 579.6,116.7 580.1,113.5 580.6,109.7 581.1,105.3 581.6,99.5 582.0,97.9 582.5,94.9 583.0,94.4 583.5,91.6 584.0,90.1" stroke-dasharray="132.4"/>
+<g class="a9" transform="translate(584.0 90.1)"><circle class="totalf ring" r="4" stroke-width="2"/>
+<g clip-path="url(#win)"><g class="a10" transform="translate(0 -2016)">
 <text x="10" y="4" text-anchor="start"><tspan class="val t1">1</tspan><tspan class="small t2"> commits · 1 person</tspan></text>
 <text x="10" y="22" text-anchor="start"><tspan class="val t1">4</tspan><tspan class="small t2"> commits · 1 person</tspan></text>
 <text x="10" y="40" text-anchor="start"><tspan class="val t1">7</tspan><tspan class="small t2"> commits · 1 person</tspan></text>
@@ -113,71 +113,70 @@ text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif} .small{font-
 <text x="10" y="976" text-anchor="start"><tspan class="val t1">110</tspan><tspan class="small t2"> commits · 20 people</tspan></text>
 <text x="10" y="994" text-anchor="start"><tspan class="val t1">131</tspan><tspan class="small t2"> commits · 21 people</tspan></text>
 <text x="10" y="1012" text-anchor="start"><tspan class="val t1">155</tspan><tspan class="small t2"> commits · 25 people</tspan></text>
-<text x="10" y="1030" text-anchor="start"><tspan class="val t1">197</tspan><tspan class="small t2"> commits · 27 people</tspan></text>
-<text x="10" y="1048" text-anchor="start"><tspan class="val t1">239</tspan><tspan class="small t2"> commits · 30 people</tspan></text>
-<text x="10" y="1066" text-anchor="start"><tspan class="val t1">261</tspan><tspan class="small t2"> commits · 30 people</tspan></text>
-<text x="10" y="1084" text-anchor="start"><tspan class="val t1">267</tspan><tspan class="small t2"> commits · 30 people</tspan></text>
-<text x="10" y="1102" text-anchor="start"><tspan class="val t1">272</tspan><tspan class="small t2"> commits · 31 people</tspan></text>
-<text x="10" y="1120" text-anchor="start"><tspan class="val t1">290</tspan><tspan class="small t2"> commits · 31 people</tspan></text>
-<text x="10" y="1138" text-anchor="start"><tspan class="val t1">311</tspan><tspan class="small t2"> commits · 31 people</tspan></text>
-<text x="10" y="1156" text-anchor="start"><tspan class="val t1">347</tspan><tspan class="small t2"> commits · 31 people</tspan></text>
-<text x="10" y="1174" text-anchor="start"><tspan class="val t1">421</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
-<text x="10" y="1192" text-anchor="start"><tspan class="val t1">436</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
-<text x="10" y="1210" text-anchor="start"><tspan class="val t1">489</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
-<text x="10" y="1228" text-anchor="start"><tspan class="val t1">502</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
-<text x="10" y="1246" text-anchor="start"><tspan class="val t1">511</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
-<text x="10" y="1264" text-anchor="start"><tspan class="val t1">514</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
-<text x="10" y="1282" text-anchor="start"><tspan class="val t1">529</tspan><tspan class="small t2"> commits · 33 people</tspan></text>
-<text x="10" y="1300" text-anchor="start"><tspan class="val t1">560</tspan><tspan class="small t2"> commits · 33 people</tspan></text>
-<text x="10" y="1318" text-anchor="start"><tspan class="val t1">583</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1336" text-anchor="start"><tspan class="val t1">609</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1354" text-anchor="start"><tspan class="val t1">617</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1372" text-anchor="start"><tspan class="val t1">624</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1390" text-anchor="start"><tspan class="val t1">625</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1408" text-anchor="start"><tspan class="val t1">656</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1426" text-anchor="start"><tspan class="val t1">685</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1444" text-anchor="start"><tspan class="val t1">716</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1462" text-anchor="start"><tspan class="val t1">743</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1480" text-anchor="start"><tspan class="val t1">805</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1498" text-anchor="start"><tspan class="val t1">832</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1516" text-anchor="start"><tspan class="val t1">855</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1534" text-anchor="start"><tspan class="val t1">945</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
-<text x="10" y="1552" text-anchor="start"><tspan class="val t1">1,036</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1570" text-anchor="start"><tspan class="val t1">1,107</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1588" text-anchor="start"><tspan class="val t1">1,179</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1606" text-anchor="start"><tspan class="val t1">1,232</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1624" text-anchor="start"><tspan class="val t1">1,285</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1642" text-anchor="start"><tspan class="val t1">1,348</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1660" text-anchor="start"><tspan class="val t1">1,411</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1678" text-anchor="start"><tspan class="val t1">1,458</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1696" text-anchor="start"><tspan class="val t1">1,520</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1714" text-anchor="start"><tspan class="val t1">1,554</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1732" text-anchor="start"><tspan class="val t1">1,562</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1750" text-anchor="start"><tspan class="val t1">1,563</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1768" text-anchor="start"><tspan class="val t1">1,597</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1786" text-anchor="start"><tspan class="val t1">1,652</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1804" text-anchor="start"><tspan class="val t1">1,699</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1822" text-anchor="start"><tspan class="val t1">1,741</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1840" text-anchor="start"><tspan class="val t1">1,784</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1858" text-anchor="start"><tspan class="val t1">1,857</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1876" text-anchor="start"><tspan class="val t1">1,901</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1894" text-anchor="start"><tspan class="val t1">1,945</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1912" text-anchor="start"><tspan class="val t1">1,995</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1930" text-anchor="start"><tspan class="val t1">2,046</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1948" text-anchor="start"><tspan class="val t1">2,113</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1966" text-anchor="start"><tspan class="val t1">2,181</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="1984" text-anchor="start"><tspan class="val t1">2,218</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="2002" text-anchor="start"><tspan class="val t1">2,287</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="2020" text-anchor="start"><tspan class="val t1">2,298</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
-<text x="10" y="2038" text-anchor="start"><tspan class="val t1">2,327</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1030" text-anchor="start"><tspan class="val t1">239</tspan><tspan class="small t2"> commits · 30 people</tspan></text>
+<text x="10" y="1048" text-anchor="start"><tspan class="val t1">261</tspan><tspan class="small t2"> commits · 30 people</tspan></text>
+<text x="10" y="1066" text-anchor="start"><tspan class="val t1">267</tspan><tspan class="small t2"> commits · 30 people</tspan></text>
+<text x="10" y="1084" text-anchor="start"><tspan class="val t1">272</tspan><tspan class="small t2"> commits · 31 people</tspan></text>
+<text x="10" y="1102" text-anchor="start"><tspan class="val t1">290</tspan><tspan class="small t2"> commits · 31 people</tspan></text>
+<text x="10" y="1120" text-anchor="start"><tspan class="val t1">311</tspan><tspan class="small t2"> commits · 31 people</tspan></text>
+<text x="10" y="1138" text-anchor="start"><tspan class="val t1">347</tspan><tspan class="small t2"> commits · 31 people</tspan></text>
+<text x="10" y="1156" text-anchor="start"><tspan class="val t1">421</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
+<text x="10" y="1174" text-anchor="start"><tspan class="val t1">436</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
+<text x="10" y="1192" text-anchor="start"><tspan class="val t1">489</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
+<text x="10" y="1210" text-anchor="start"><tspan class="val t1">502</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
+<text x="10" y="1228" text-anchor="start"><tspan class="val t1">511</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
+<text x="10" y="1246" text-anchor="start"><tspan class="val t1">514</tspan><tspan class="small t2"> commits · 32 people</tspan></text>
+<text x="10" y="1264" text-anchor="start"><tspan class="val t1">529</tspan><tspan class="small t2"> commits · 33 people</tspan></text>
+<text x="10" y="1282" text-anchor="start"><tspan class="val t1">560</tspan><tspan class="small t2"> commits · 33 people</tspan></text>
+<text x="10" y="1300" text-anchor="start"><tspan class="val t1">583</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1318" text-anchor="start"><tspan class="val t1">609</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1336" text-anchor="start"><tspan class="val t1">617</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1354" text-anchor="start"><tspan class="val t1">624</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1372" text-anchor="start"><tspan class="val t1">625</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1390" text-anchor="start"><tspan class="val t1">656</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1408" text-anchor="start"><tspan class="val t1">685</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1426" text-anchor="start"><tspan class="val t1">716</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1444" text-anchor="start"><tspan class="val t1">743</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1462" text-anchor="start"><tspan class="val t1">805</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1480" text-anchor="start"><tspan class="val t1">832</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1498" text-anchor="start"><tspan class="val t1">855</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1516" text-anchor="start"><tspan class="val t1">945</tspan><tspan class="small t2"> commits · 34 people</tspan></text>
+<text x="10" y="1534" text-anchor="start"><tspan class="val t1">1,036</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1552" text-anchor="start"><tspan class="val t1">1,107</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1570" text-anchor="start"><tspan class="val t1">1,179</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1588" text-anchor="start"><tspan class="val t1">1,232</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1606" text-anchor="start"><tspan class="val t1">1,285</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1624" text-anchor="start"><tspan class="val t1">1,348</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1642" text-anchor="start"><tspan class="val t1">1,411</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1660" text-anchor="start"><tspan class="val t1">1,458</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1678" text-anchor="start"><tspan class="val t1">1,520</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1696" text-anchor="start"><tspan class="val t1">1,554</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1714" text-anchor="start"><tspan class="val t1">1,562</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1732" text-anchor="start"><tspan class="val t1">1,563</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1750" text-anchor="start"><tspan class="val t1">1,597</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1768" text-anchor="start"><tspan class="val t1">1,652</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1786" text-anchor="start"><tspan class="val t1">1,699</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1804" text-anchor="start"><tspan class="val t1">1,784</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1822" text-anchor="start"><tspan class="val t1">1,857</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1840" text-anchor="start"><tspan class="val t1">1,901</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1858" text-anchor="start"><tspan class="val t1">1,945</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1876" text-anchor="start"><tspan class="val t1">1,995</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1894" text-anchor="start"><tspan class="val t1">2,046</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1912" text-anchor="start"><tspan class="val t1">2,113</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1930" text-anchor="start"><tspan class="val t1">2,181</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1948" text-anchor="start"><tspan class="val t1">2,218</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1966" text-anchor="start"><tspan class="val t1">2,287</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="1984" text-anchor="start"><tspan class="val t1">2,298</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="2002" text-anchor="start"><tspan class="val t1">2,362</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
+<text x="10" y="2020" text-anchor="start"><tspan class="val t1">2,398</tspan><tspan class="small t2"> commits · 35 people</tspan></text>
 </g></g>
 </g>
 </g>
 <text class="small t2" x="59.4" y="212.0" text-anchor="middle">Jan 24</text>
-<text class="small t2" x="148.6" y="212.0" text-anchor="middle">Jul 24</text>
-<text class="small t2" x="238.7" y="212.0" text-anchor="middle">Jan 25</text>
-<text class="small t2" x="327.3" y="212.0" text-anchor="middle">Jul 25</text>
-<text class="small t2" x="417.5" y="212.0" text-anchor="middle">Jan 26</text>
-<text class="small t2" x="506.1" y="212.0" text-anchor="middle">Jul 26</text>
-<text class="small t2" x="740" y="230" text-anchor="end">Updated 7 Dec 2026</text>
+<text class="small t2" x="148.5" y="212.0" text-anchor="middle">Jul 24</text>
+<text class="small t2" x="238.5" y="212.0" text-anchor="middle">Jan 25</text>
+<text class="small t2" x="327.1" y="212.0" text-anchor="middle">Jul 25</text>
+<text class="small t2" x="417.1" y="212.0" text-anchor="middle">Jan 26</text>
+<text class="small t2" x="505.7" y="212.0" text-anchor="middle">Jul 26</text>
+<text class="small t2" x="740" y="230" text-anchor="end">Updated 8 Dec 2026</text>
 </svg>
