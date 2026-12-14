@@ -35,25 +35,25 @@ text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif} .small{font-
 <line class="grid" x1="56" x2="584" y1="64.0" y2="64.0" stroke-width="1"/>
 <text class="small t2" x="48" y="68.0" text-anchor="end">4,000</text>
 <text class="small t2" x="62.0" y="60">2023/24 · 8</text>
-<line class="grid" x1="178.3" x2="178.3" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
-<text class="small t2" x="184.3" y="60">2024/25 · 293</text>
-<line class="grid" x1="356.0" x2="356.0" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
-<text class="small t2" x="362.0" y="60">2025/26 · 186</text>
-<line class="grid" x1="533.8" x2="533.8" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
-<text class="small t2" x="539.8" y="60">2026/27 · 3,266</text>
+<line class="grid" x1="178.1" x2="178.1" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
+<text class="small t2" x="184.1" y="60">2024/25 · 293</text>
+<line class="grid" x1="355.8" x2="355.8" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
+<text class="small t2" x="361.8" y="60">2025/26 · 186</text>
+<line class="grid" x1="533.4" x2="533.4" y1="56" y2="194.0" stroke-width="1" stroke-dasharray="3 3"/>
+<text class="small t2" x="539.4" y="60">2026/27 · 3,460</text>
 <defs><clipPath id="win"><rect x="0" y="-9" width="220" height="18"/></clipPath></defs>
 
 <g class="fade">
-<polygon class="area a1" points="56.0,194.0 56.0,194.0 59.9,194.0 60.4,193.9 60.9,193.8 116.9,193.8 117.4,193.7 177.8,193.7 177.8,194.0"/>
-<polyline class="line total a2" points="56.0,194.0 59.9,194.0 60.4,193.9 60.9,193.8 116.9,193.8 117.4,193.7 177.8,193.7" stroke-dasharray="122.8"/>
-<polygon class="area a3" points="178.3,194.0 178.3,194.0 209.4,194.0 209.9,194.0 227.0,194.0 227.5,193.9 229.9,193.9 230.4,193.7 232.8,193.7 233.3,193.4 235.2,193.4 235.7,193.4 236.2,193.1 239.6,193.1 240.1,193.0 243.0,193.0 243.5,192.9 244.0,192.7 244.5,192.6 245.0,192.4 245.5,192.4 246.0,192.4 246.5,192.2 246.9,192.0 247.4,191.9 247.9,191.6 248.4,191.6 248.9,191.5 249.4,191.3 269.8,191.3 270.3,190.8 270.8,190.3 273.2,190.3 273.7,190.2 278.6,190.2 279.1,190.1 282.0,190.1 282.5,190.0 283.0,190.0 283.5,190.0 284.0,190.0 284.4,188.4 284.9,186.3 285.4,186.0 286.9,186.0 287.4,184.8 287.9,184.7 288.3,184.7 288.8,184.7 289.3,184.6 292.7,184.6 293.2,184.5 355.6,184.5 355.6,194.0"/>
-<polyline class="line total a4" points="178.3,194.0 209.4,194.0 209.9,194.0 227.0,194.0 227.5,193.9 229.9,193.9 230.4,193.7 232.8,193.7 233.3,193.4 235.2,193.4 235.7,193.4 236.2,193.1 239.6,193.1 240.1,193.0 243.0,193.0 243.5,192.9 244.0,192.7 244.5,192.6 245.0,192.4 245.5,192.4 246.0,192.4 246.5,192.2 246.9,192.0 247.4,191.9 247.9,191.6 248.4,191.6 248.9,191.5 249.4,191.3 269.8,191.3 270.3,190.8 270.8,190.3 273.2,190.3 273.7,190.2 278.6,190.2 279.1,190.1 282.0,190.1 282.5,190.0 283.0,190.0 283.5,190.0 284.0,190.0 284.4,188.4 284.9,186.3 285.4,186.0 286.9,186.0 287.4,184.8 287.9,184.7 288.3,184.7 288.8,184.7 289.3,184.6 292.7,184.6 293.2,184.5 355.6,184.5" stroke-dasharray="183.1"/>
-<polygon class="area a5" points="356.0,194.0 356.0,194.0 397.4,194.0 397.9,193.4 398.4,193.4 398.9,193.4 434.0,193.4 434.5,193.3 437.4,193.3 437.9,193.3 438.4,192.2 438.8,189.9 439.3,188.2 439.8,188.1 441.3,188.1 441.8,188.0 442.3,188.0 533.3,188.0 533.3,194.0"/>
-<polyline class="line total a6" points="356.0,194.0 397.4,194.0 397.9,193.4 398.4,193.4 398.9,193.4 434.0,193.4 434.5,193.3 437.4,193.3 437.9,193.3 438.4,192.2 438.8,189.9 439.3,188.2 439.8,188.1 441.3,188.1 441.8,188.0 442.3,188.0 533.3,188.0" stroke-dasharray="182.5"/>
-<polygon class="area a7" points="533.8,194.0 533.8,194.0 549.9,194.0 550.4,194.0 550.9,193.9 553.8,193.9 554.3,193.1 554.8,192.2 555.3,191.8 555.7,190.4 556.2,189.7 556.7,189.0 557.2,186.2 557.7,185.5 558.2,185.3 558.7,185.2 559.2,184.6 559.6,183.4 560.1,181.7 560.6,179.2 561.1,177.9 561.6,174.9 562.1,174.4 562.6,174.1 563.1,174.0 563.5,173.6 564.0,172.6 564.5,171.7 565.0,170.3 565.5,170.1 566.0,169.9 566.5,169.9 567.0,169.8 567.4,168.7 567.9,167.8 568.4,166.5 568.9,165.6 569.4,163.6 569.9,162.7 570.4,161.5 570.8,155.7 571.3,151.0 571.8,147.5 572.3,143.4 572.8,141.8 573.3,139.6 573.8,138.1 574.3,137.8 574.7,137.8 575.2,137.8 575.7,136.6 576.2,134.8 576.7,132.7 577.2,129.7 577.7,127.3 578.2,124.0 578.6,120.3 579.1,114.9 579.6,113.2 580.1,109.9 580.6,108.7 581.1,105.3 581.6,100.0 582.1,95.0 582.5,93.2 583.0,92.0 583.5,89.4 584.0,87.9 584.0,194.0"/>
-<polyline class="line total a8" points="533.8,194.0 549.9,194.0 550.4,194.0 550.9,193.9 553.8,193.9 554.3,193.1 554.8,192.2 555.3,191.8 555.7,190.4 556.2,189.7 556.7,189.0 557.2,186.2 557.7,185.5 558.2,185.3 558.7,185.2 559.2,184.6 559.6,183.4 560.1,181.7 560.6,179.2 561.1,177.9 561.6,174.9 562.1,174.4 562.6,174.1 563.1,174.0 563.5,173.6 564.0,172.6 564.5,171.7 565.0,170.3 565.5,170.1 566.0,169.9 566.5,169.9 567.0,169.8 567.4,168.7 567.9,167.8 568.4,166.5 568.9,165.6 569.4,163.6 569.9,162.7 570.4,161.5 570.8,155.7 571.3,151.0 571.8,147.5 572.3,143.4 572.8,141.8 573.3,139.6 573.8,138.1 574.3,137.8 574.7,137.8 575.2,137.8 575.7,136.6 576.2,134.8 576.7,132.7 577.2,129.7 577.7,127.3 578.2,124.0 578.6,120.3 579.1,114.9 579.6,113.2 580.1,109.9 580.6,108.7 581.1,105.3 581.6,100.0 582.1,95.0 582.5,93.2 583.0,92.0 583.5,89.4 584.0,87.9" stroke-dasharray="135.5"/>
-<g class="a9" transform="translate(584.0 87.9)"><circle class="totalf ring" r="4" stroke-width="2"/>
-<g clip-path="url(#win)"><g class="a10" transform="translate(0 -2088)">
+<polygon class="area a1" points="56.0,194.0 56.0,194.0 59.9,194.0 60.4,193.9 60.9,193.8 116.8,193.8 117.3,193.7 177.7,193.7 177.7,194.0"/>
+<polyline class="line total a2" points="56.0,194.0 59.9,194.0 60.4,193.9 60.9,193.8 116.8,193.8 117.3,193.7 177.7,193.7" stroke-dasharray="122.7"/>
+<polygon class="area a3" points="178.1,194.0 178.1,194.0 209.3,194.0 209.8,194.0 226.8,194.0 227.3,193.9 229.7,193.9 230.2,193.7 232.6,193.7 233.1,193.4 235.1,193.4 235.6,193.4 236.1,193.1 239.5,193.1 239.9,193.0 242.9,193.0 243.4,192.9 243.8,192.7 244.3,192.6 244.8,192.4 245.3,192.4 245.8,192.4 246.3,192.2 246.8,192.0 247.2,191.9 247.7,191.6 248.2,191.6 248.7,191.5 249.2,191.3 269.6,191.3 270.1,190.8 270.6,190.3 273.0,190.3 273.5,190.2 278.4,190.2 278.9,190.1 281.8,190.1 282.3,190.0 282.8,190.0 283.3,190.0 283.7,190.0 284.2,188.4 284.7,186.3 285.2,186.0 286.7,186.0 287.2,184.8 287.6,184.7 288.1,184.7 288.6,184.7 289.1,184.6 292.5,184.6 293.0,184.5 355.3,184.5 355.3,194.0"/>
+<polyline class="line total a4" points="178.1,194.0 209.3,194.0 209.8,194.0 226.8,194.0 227.3,193.9 229.7,193.9 230.2,193.7 232.6,193.7 233.1,193.4 235.1,193.4 235.6,193.4 236.1,193.1 239.5,193.1 239.9,193.0 242.9,193.0 243.4,192.9 243.8,192.7 244.3,192.6 244.8,192.4 245.3,192.4 245.8,192.4 246.3,192.2 246.8,192.0 247.2,191.9 247.7,191.6 248.2,191.6 248.7,191.5 249.2,191.3 269.6,191.3 270.1,190.8 270.6,190.3 273.0,190.3 273.5,190.2 278.4,190.2 278.9,190.1 281.8,190.1 282.3,190.0 282.8,190.0 283.3,190.0 283.7,190.0 284.2,188.4 284.7,186.3 285.2,186.0 286.7,186.0 287.2,184.8 287.6,184.7 288.1,184.7 288.6,184.7 289.1,184.6 292.5,184.6 293.0,184.5 355.3,184.5" stroke-dasharray="182.9"/>
+<polygon class="area a5" points="355.8,194.0 355.8,194.0 397.1,194.0 397.6,193.4 398.1,193.4 398.6,193.4 433.6,193.4 434.1,193.3 437.0,193.3 437.5,193.3 438.0,192.2 438.5,189.9 439.0,188.2 439.5,188.1 440.9,188.1 441.4,188.0 441.9,188.0 532.9,188.0 532.9,194.0"/>
+<polyline class="line total a6" points="355.8,194.0 397.1,194.0 397.6,193.4 398.1,193.4 398.6,193.4 433.6,193.4 434.1,193.3 437.0,193.3 437.5,193.3 438.0,192.2 438.5,189.9 439.0,188.2 439.5,188.1 440.9,188.1 441.4,188.0 441.9,188.0 532.9,188.0" stroke-dasharray="182.2"/>
+<polygon class="area a7" points="533.4,194.0 533.4,194.0 549.4,194.0 549.9,194.0 550.4,193.9 553.3,193.9 553.8,193.1 554.3,192.2 554.8,191.8 555.3,190.4 555.8,189.7 556.3,189.0 556.7,186.2 557.2,185.5 557.7,185.3 558.2,185.2 558.7,184.6 559.2,183.4 559.7,181.7 560.2,179.2 560.6,177.9 561.1,174.9 561.6,174.4 562.1,174.1 562.6,174.0 563.1,173.6 563.6,172.6 564.0,171.7 564.5,170.3 565.0,170.1 565.5,169.9 566.0,169.9 566.5,169.8 567.0,168.7 567.5,167.8 567.9,166.5 568.4,165.6 568.9,163.6 569.4,162.7 569.9,161.5 570.4,155.7 570.9,151.0 571.3,147.5 571.8,143.4 572.3,141.8 572.8,139.6 573.3,138.1 573.8,137.8 574.3,137.8 574.8,137.8 575.2,136.6 575.7,134.8 576.2,132.7 576.7,129.7 577.2,127.3 577.7,124.0 578.2,119.7 578.6,114.2 579.1,112.5 579.6,109.2 580.1,108.0 580.6,104.6 581.1,99.3 581.6,94.1 582.1,92.0 582.5,90.6 583.0,87.9 583.5,85.0 584.0,81.5 584.0,194.0"/>
+<polyline class="line total a8" points="533.4,194.0 549.4,194.0 549.9,194.0 550.4,193.9 553.3,193.9 553.8,193.1 554.3,192.2 554.8,191.8 555.3,190.4 555.8,189.7 556.3,189.0 556.7,186.2 557.2,185.5 557.7,185.3 558.2,185.2 558.7,184.6 559.2,183.4 559.7,181.7 560.2,179.2 560.6,177.9 561.1,174.9 561.6,174.4 562.1,174.1 562.6,174.0 563.1,173.6 563.6,172.6 564.0,171.7 564.5,170.3 565.0,170.1 565.5,169.9 566.0,169.9 566.5,169.8 567.0,168.7 567.5,167.8 567.9,166.5 568.4,165.6 568.9,163.6 569.4,162.7 569.9,161.5 570.4,155.7 570.9,151.0 571.3,147.5 571.8,143.4 572.3,141.8 572.8,139.6 573.3,138.1 573.8,137.8 574.3,137.8 574.8,137.8 575.2,136.6 575.7,134.8 576.2,132.7 576.7,129.7 577.2,127.3 577.7,124.0 578.2,119.7 578.6,114.2 579.1,112.5 579.6,109.2 580.1,108.0 580.6,104.6 581.1,99.3 581.6,94.1 582.1,92.0 582.5,90.6 583.0,87.9 583.5,85.0 584.0,81.5" stroke-dasharray="141.9"/>
+<g class="a9" transform="translate(584.0 81.5)"><circle class="totalf ring" r="4" stroke-width="2"/>
+<g clip-path="url(#win)"><g class="a10" transform="translate(0 -2124)">
 <text x="10" y="4" text-anchor="start"><tspan class="val t1">1</tspan><tspan class="small t2"> commits · 1 person</tspan></text>
 <text x="10" y="22" text-anchor="start"><tspan class="val t1">4</tspan><tspan class="small t2"> commits · 1 person</tspan></text>
 <text x="10" y="40" text-anchor="start"><tspan class="val t1">7</tspan><tspan class="small t2"> commits · 1 person</tspan></text>
@@ -154,31 +154,33 @@ text{font-family:-apple-system,Segoe UI,Helvetica,Arial,sans-serif} .small{font-
 <text x="10" y="1750" text-anchor="start"><tspan class="val t1">1,822</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
 <text x="10" y="1768" text-anchor="start"><tspan class="val t1">1,886</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
 <text x="10" y="1786" text-anchor="start"><tspan class="val t1">1,978</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1804" text-anchor="start"><tspan class="val t1">2,051</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1822" text-anchor="start"><tspan class="val t1">2,153</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1840" text-anchor="start"><tspan class="val t1">2,267</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1858" text-anchor="start"><tspan class="val t1">2,350</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1876" text-anchor="start"><tspan class="val t1">2,434</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1894" text-anchor="start"><tspan class="val t1">2,487</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1912" text-anchor="start"><tspan class="val t1">2,588</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1930" text-anchor="start"><tspan class="val t1">2,626</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1948" text-anchor="start"><tspan class="val t1">2,728</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1966" text-anchor="start"><tspan class="val t1">2,810</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="1984" text-anchor="start"><tspan class="val t1">2,893</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="2002" text-anchor="start"><tspan class="val t1">2,969</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="2020" text-anchor="start"><tspan class="val t1">3,046</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="2038" text-anchor="start"><tspan class="val t1">3,103</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="2056" text-anchor="start"><tspan class="val t1">3,140</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="2074" text-anchor="start"><tspan class="val t1">3,217</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
-<text x="10" y="2092" text-anchor="start"><tspan class="val t1">3,266</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1804" text-anchor="start"><tspan class="val t1">2,053</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1822" text-anchor="start"><tspan class="val t1">2,155</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1840" text-anchor="start"><tspan class="val t1">2,220</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1858" text-anchor="start"><tspan class="val t1">2,285</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1876" text-anchor="start"><tspan class="val t1">2,370</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1894" text-anchor="start"><tspan class="val t1">2,455</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1912" text-anchor="start"><tspan class="val t1">2,508</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1930" text-anchor="start"><tspan class="val t1">2,609</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1948" text-anchor="start"><tspan class="val t1">2,647</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1966" text-anchor="start"><tspan class="val t1">2,750</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="1984" text-anchor="start"><tspan class="val t1">2,832</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="2002" text-anchor="start"><tspan class="val t1">2,915</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="2020" text-anchor="start"><tspan class="val t1">2,995</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="2038" text-anchor="start"><tspan class="val t1">3,075</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="2056" text-anchor="start"><tspan class="val t1">3,137</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="2074" text-anchor="start"><tspan class="val t1">3,182</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="2092" text-anchor="start"><tspan class="val t1">3,264</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="2110" text-anchor="start"><tspan class="val t1">3,355</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
+<text x="10" y="2128" text-anchor="start"><tspan class="val t1">3,460</tspan><tspan class="small t2"> commits · 36 people</tspan></text>
 </g></g>
 </g>
 </g>
 <text class="small t2" x="59.4" y="212.0" text-anchor="middle">Jan 24</text>
-<text class="small t2" x="148.1" y="212.0" text-anchor="middle">Jul 24</text>
-<text class="small t2" x="237.7" y="212.0" text-anchor="middle">Jan 25</text>
-<text class="small t2" x="325.8" y="212.0" text-anchor="middle">Jul 25</text>
-<text class="small t2" x="415.5" y="212.0" text-anchor="middle">Jan 26</text>
-<text class="small t2" x="503.6" y="212.0" text-anchor="middle">Jul 26</text>
-<text class="small t2" x="740" y="230" text-anchor="end">Updated 13 Dec 2026</text>
+<text class="small t2" x="148.0" y="212.0" text-anchor="middle">Jul 24</text>
+<text class="small t2" x="237.5" y="212.0" text-anchor="middle">Jan 25</text>
+<text class="small t2" x="325.6" y="212.0" text-anchor="middle">Jul 25</text>
+<text class="small t2" x="415.1" y="212.0" text-anchor="middle">Jan 26</text>
+<text class="small t2" x="503.2" y="212.0" text-anchor="middle">Jul 26</text>
+<text class="small t2" x="740" y="230" text-anchor="end">Updated 14 Dec 2026</text>
 </svg>
